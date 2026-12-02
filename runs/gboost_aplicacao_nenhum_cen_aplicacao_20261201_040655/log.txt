@@ -1,0 +1,16 @@
+[09:55:33] RUN gboost_aplicacao_nenhum_cen_aplicacao_20261201_095533
+[09:55:33] dev=(2400, 16) teste=(600, 16) | taxa inadimplência dev=0.313
+[09:55:33] modelo: HistGradientBoostingClassifier(learning_rate=0.05, max_iter=300,
+                               random_state=42)
+[09:55:33] validação cruzada...
+[09:55:34]   fold  1: roc_auc=0.7379 (treino 0.9727)
+[09:55:35]   fold  2: roc_auc=0.7735 (treino 0.9710)
+[09:55:36]   fold  3: roc_auc=0.7515 (treino 0.9718)
+[09:55:36]   fold  4: roc_auc=0.7585 (treino 0.9724)
+[09:55:37]   fold  5: roc_auc=0.7503 (treino 0.9696)
+[09:55:38]   fold  6: roc_auc=0.7226 (treino 0.9734)
+[09:55:39]   fold  7: roc_auc=0.7514 (treino 0.9696)
+[09:55:39]   fold  8: roc_auc=0.7207 (treino 0.9747)
+[09:55:40]   fold  9: roc_auc=0.7330 (treino 0.9747)
+[09:55:41]   fold 10: roc_auc=0.7850 (treino 0.9675)
+[09:55:41] VALIDAÇÃO roc_auc=0.7485±0.0208 f1=0.5716 threshold=0.22

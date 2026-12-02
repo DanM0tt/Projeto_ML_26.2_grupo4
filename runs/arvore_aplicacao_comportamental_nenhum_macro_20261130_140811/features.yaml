@@ -1,0 +1,29 @@
+numericas:
+- capital_social_ord
+- idade_cnpj_ord
+- serasa_negativacoes
+- serasa_protestos
+- serasa_socio_negativado
+- serasa_n_tipos_credores
+- serasa_credor_financeiro
+- tem_ifood
+- ifood_avaliacoes_ord
+- ifood_preco_ord
+- tem_google_maps
+- gmaps_avaliacoes_ord
+- hist_n_pedidos
+- hist_atraso_max
+- hist_atraso_medio
+- hist_frac_atrasados
+- hist_frac_atraso_grave
+- hist_valor_medio
+- hist_valor_max
+- tem_historico
+- macro_selic_aa
+- macro_inadimplencia_pj_brasil
+- macro_ipca_12m
+categoricas:
+- segmento_cliente
+- natureza_juridica
+- fonte_cliente
+- cnae_divisao

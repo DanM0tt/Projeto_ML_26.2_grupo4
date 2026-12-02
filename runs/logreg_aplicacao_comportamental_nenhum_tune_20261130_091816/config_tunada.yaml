@@ -1,0 +1,43 @@
+seed: 42
+versao_dados: v1
+dados:
+  clientes: data/raw/clientes.csv
+  pedidos: data/raw/pedidos.csv
+  splits: data/splits.csv
+  macro: data/external/macro_mensal.csv
+features:
+  cenario: aplicacao_comportamental
+  colunas: null
+  remover:
+  - municipio
+  macro: false
+balanceamento: nenhum
+validacao:
+  n_splits: 5
+  n_repeats: 2
+threshold:
+  estrategia: max_f1
+  valor: 0.5
+  custo_fn: 5
+  custo_fp: 1
+modelo:
+  nome: logreg
+  params:
+    C: 3.0863819818035108
+    penalty: l1
+    solver: liblinear
+tuning:
+  n_trials: 30
+  espaco:
+    C:
+    - float_log
+    - 0.001
+    - 100
+    penalty:
+    - categorical
+    - l1
+    - l2
+    solver:
+    - categorical
+    - liblinear
+tag: tunado

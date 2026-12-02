@@ -1,0 +1,15 @@
+[09:49:48] RUN arvore_aplicacao_comportamental_smote_bal_smote_20261201_094948
+[09:49:48] dev=(2400, 24) teste=(600, 24) | taxa inadimplência dev=0.313
+[09:49:48] modelo: DecisionTreeClassifier(max_depth=5, min_samples_leaf=20, random_state=42)
+[09:49:48] validação cruzada...
+[09:49:48]   fold  1: roc_auc=0.7484 (treino 0.7736)
+[09:49:48]   fold  2: roc_auc=0.7359 (treino 0.7693)
+[09:49:48]   fold  3: roc_auc=0.7169 (treino 0.7796)
+[09:49:48]   fold  4: roc_auc=0.7301 (treino 0.7751)
+[09:49:48]   fold  5: roc_auc=0.7316 (treino 0.7610)
+[09:49:48]   fold  6: roc_auc=0.7348 (treino 0.7626)
+[09:49:48]   fold  7: roc_auc=0.7248 (treino 0.7706)
+[09:49:48]   fold  8: roc_auc=0.7080 (treino 0.7755)
+[09:49:48]   fold  9: roc_auc=0.7147 (treino 0.7712)
+[09:49:48]   fold 10: roc_auc=0.7852 (treino 0.7656)
+[09:49:49] VALIDAÇÃO roc_auc=0.7331±0.0218 f1=0.5691 threshold=0.54

@@ -1,0 +1,17 @@
+[09:57:23] RUN mlp_aplicacao_comportamental_smote_bal_smote_20261201_095723
+[09:57:23] dev=(2400, 24) teste=(600, 24) | taxa inadimplência dev=0.313
+[09:57:23] modelo: MLPClassifier(alpha=0.01, batch_size=64, early_stopping=True,
+              hidden_layer_sizes=(32, 16), max_iter=500, n_iter_no_change=20,
+              random_state=42)
+[09:57:23] validação cruzada...
+[09:57:24]   fold  1: roc_auc=0.7611 (treino 0.8970)
+[09:57:25]   fold  2: roc_auc=0.7922 (treino 0.9014)
+[09:57:26]   fold  3: roc_auc=0.7725 (treino 0.9095)
+[09:57:26]   fold  4: roc_auc=0.7746 (treino 0.8950)
+[09:57:27]   fold  5: roc_auc=0.7583 (treino 0.8804)
+[09:57:28]   fold  6: roc_auc=0.7678 (treino 0.9281)
+[09:57:29]   fold  7: roc_auc=0.7775 (treino 0.9087)
+[09:57:30]   fold  8: roc_auc=0.7322 (treino 0.9092)
+[09:57:31]   fold  9: roc_auc=0.7405 (treino 0.9201)
+[09:57:32]   fold 10: roc_auc=0.7797 (treino 0.8831)
+[09:57:32] VALIDAÇÃO roc_auc=0.7656±0.0182 f1=0.5889 threshold=0.47

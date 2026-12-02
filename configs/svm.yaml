@@ -1,0 +1,10 @@
+# [Pessoa B] SVM com kernel RBF – fronteira não linear baseada em margem
+modelo:
+  nome: svm
+  params: {C: 1.0, kernel: rbf, gamma: scale}
+
+tuning:
+  n_trials: 20
+  espaco:
+    C: [float_log, 0.01, 100]
+    gamma: [float_log, 0.0001, 1]

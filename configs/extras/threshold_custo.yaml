@@ -1,0 +1,7 @@
+# [Pessoa C] Threshold por custo: errar um inadimplente (FN) custa X vezes mais que negar um bom (FP).
+# Justificar a razão de custo no relatório (ex.: perda do valor do pedido vs. margem perdida).
+threshold:
+  estrategia: custo
+  custo_fn: 5
+  custo_fp: 1
+tag: thr_custo

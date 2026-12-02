@@ -1,0 +1,17 @@
+[09:57:39] RUN mlp_aplicacao_comportamental_nenhum_macro_20261201_095739
+[09:57:39] dev=(2400, 27) teste=(600, 27) | taxa inadimplência dev=0.313
+[09:57:39] modelo: MLPClassifier(alpha=0.01, batch_size=64, early_stopping=True,
+              hidden_layer_sizes=(32, 16), max_iter=500, n_iter_no_change=20,
+              random_state=42)
+[09:57:39] validação cruzada...
+[09:57:39]   fold  1: roc_auc=0.8027 (treino 0.8238)
+[09:57:39]   fold  2: roc_auc=0.8104 (treino 0.8312)
+[09:57:40]   fold  3: roc_auc=0.7796 (treino 0.8321)
+[09:57:40]   fold  4: roc_auc=0.7979 (treino 0.8591)
+[09:57:40]   fold  5: roc_auc=0.7596 (treino 0.8198)
+[09:57:41]   fold  6: roc_auc=0.8097 (treino 0.8679)
+[09:57:41]   fold  7: roc_auc=0.7882 (treino 0.8203)
+[09:57:42]   fold  8: roc_auc=0.7812 (treino 0.8616)
+[09:57:42]   fold  9: roc_auc=0.7453 (treino 0.8198)
+[09:57:42]   fold 10: roc_auc=0.7626 (treino 0.7694)
+[09:57:43] VALIDAÇÃO roc_auc=0.7837±0.0223 f1=0.6048 threshold=0.35

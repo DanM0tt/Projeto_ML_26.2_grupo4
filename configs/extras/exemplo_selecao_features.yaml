@@ -1,0 +1,17 @@
+# [Pessoa B] Exemplo de seleção de features. Copie, ajuste a lista e use assim:
+#   python executar.py --config configs/logreg.yaml configs/extras/exemplo_selecao_features.yaml
+# A lista final deve sair da EDA + seleção (SFS / importância) e ser justificada no relatório.
+features:
+  colunas:
+    - idade_cnpj_ord
+    - capital_social_ord
+    - serasa_negativacoes
+    - serasa_socio_negativado
+    - serasa_n_tipos_credores
+    - fonte_cliente
+    - natureza_juridica
+    - segmento_cliente
+    - tem_historico
+    - hist_frac_atrasados
+    - hist_atraso_max
+tag: selecao_v1

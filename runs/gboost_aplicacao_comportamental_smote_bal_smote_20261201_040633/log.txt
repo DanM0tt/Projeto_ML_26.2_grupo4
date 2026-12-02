@@ -1,0 +1,16 @@
+[09:55:23] RUN gboost_aplicacao_comportamental_smote_bal_smote_20261201_095523
+[09:55:23] dev=(2400, 24) teste=(600, 24) | taxa inadimplência dev=0.313
+[09:55:23] modelo: HistGradientBoostingClassifier(learning_rate=0.05, max_iter=300,
+                               random_state=42)
+[09:55:23] validação cruzada...
+[09:55:24]   fold  1: roc_auc=0.7681 (treino 0.9808)
+[09:55:25]   fold  2: roc_auc=0.7999 (treino 0.9819)
+[09:55:26]   fold  3: roc_auc=0.7605 (treino 0.9790)
+[09:55:27]   fold  4: roc_auc=0.7671 (treino 0.9793)
+[09:55:28]   fold  5: roc_auc=0.7739 (treino 0.9829)
+[09:55:29]   fold  6: roc_auc=0.7761 (treino 0.9809)
+[09:55:30]   fold  7: roc_auc=0.7798 (treino 0.9783)
+[09:55:31]   fold  8: roc_auc=0.7277 (treino 0.9834)
+[09:55:32]   fold  9: roc_auc=0.7570 (treino 0.9844)
+[09:55:33]   fold 10: roc_auc=0.7917 (treino 0.9787)
+[09:55:33] VALIDAÇÃO roc_auc=0.7702±0.0199 f1=0.5947 threshold=0.27

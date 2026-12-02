@@ -1,0 +1,25 @@
+caso,prob,regra,peso
+maior_risco,0.96614362921646,hist_n_pedidos <= 0.00,0.2103717340887994
+maior_risco,0.96614362921646,serasa_n_tipos_credores > 0.00,0.1937140040228541
+maior_risco,0.96614362921646,0.00 < serasa_socio_negativado <= 1.00,0.1263832102084787
+maior_risco,0.96614362921646,fonte_cliente=Fonte 5,0.1218075486407761
+maior_risco,0.96614362921646,serasa_credor_financeiro > 0.00,0.0968542723701515
+maior_risco,0.96614362921646,natureza_juridica=213-5,0.0896002537823515
+maior_risco,0.96614362921646,hist_atraso_medio <= 0.00,-0.0670426825777133
+maior_risco,0.96614362921646,segmento_cliente=Segmento 20,0.0569569737496121
+menor_risco,0.0040278748472165,idade_cnpj_ord > 17.00,-0.2094323346913021
+menor_risco,0.0040278748472165,hist_n_pedidos > 0.00,-0.2061398261793645
+menor_risco,0.0040278748472165,serasa_n_tipos_credores > 0.00,0.1793211727194834
+menor_risco,0.0040278748472165,serasa_socio_negativado <= 0.00,-0.1316456542018833
+menor_risco,0.0040278748472165,fonte_cliente=Fonte 5,0.1001616637791218
+menor_risco,0.0040278748472165,segmento_cliente=Segmento 16,-0.0909022261424451
+menor_risco,0.0040278748472165,serasa_credor_financeiro <= 0.00,-0.0885664623438
+menor_risco,0.0040278748472165,natureza_juridica=213-5,0.0815983624739084
+perto_do_threshold,0.3291412760576415,hist_n_pedidos <= 0.00,0.2052783246745162
+perto_do_threshold,0.3291412760576415,serasa_n_tipos_credores <= 0.00,-0.199674118599178
+perto_do_threshold,0.3291412760576415,serasa_socio_negativado <= 0.00,-0.1387145320352714
+perto_do_threshold,0.3291412760576415,fonte_cliente=Fonte 5,0.1055685295317017
+perto_do_threshold,0.3291412760576415,serasa_credor_financeiro <= 0.00,-0.0934675554374427
+perto_do_threshold,0.3291412760576415,natureza_juridica=213-5,0.08832944781537
+perto_do_threshold,0.3291412760576415,12.00 < idade_cnpj_ord <= 17.00,-0.0712652945085061
+perto_do_threshold,0.3291412760576415,hist_atraso_medio <= 0.00,-0.0622834657746311

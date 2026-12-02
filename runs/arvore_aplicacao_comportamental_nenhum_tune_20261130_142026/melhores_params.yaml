@@ -1,0 +1,4 @@
+max_depth: 18
+min_samples_leaf: 44
+criterion: entropy
+ccp_alpha: 5.344076575060586e-07

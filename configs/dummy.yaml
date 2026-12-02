@@ -1,0 +1,4 @@
+# Baseline trivial: prevê a probabilidade média (AUC = 0.5). Todo modelo tem que ganhar dele.
+modelo:
+  nome: dummy
+  params: {strategy: prior}

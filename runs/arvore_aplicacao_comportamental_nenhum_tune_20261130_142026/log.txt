@@ -1,0 +1,2 @@
+[09:49:56] melhor roc_auc CV=0.7468 params={'max_depth': 18, 'min_samples_leaf': 44, 'criterion': 'entropy', 'ccp_alpha': 5.344076575060586e-07}
+[09:49:56] próximo passo: python executar.py --config runs/arvore_aplicacao_comportamental_nenhum_tune_20261201_094952/config_tunada.yaml --teste

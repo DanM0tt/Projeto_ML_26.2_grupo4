@@ -1,0 +1,49 @@
+seed: 42
+versao_dados: v1
+dados:
+  clientes: data/raw/clientes.csv
+  pedidos: data/raw/pedidos.csv
+  splits: data/splits.csv
+  macro: data/external/macro_mensal.csv
+features:
+  cenario: aplicacao_comportamental
+  colunas: null
+  remover:
+  - municipio
+  macro: false
+balanceamento: class_weight
+validacao:
+  n_splits: 5
+  n_repeats: 2
+threshold:
+  estrategia: max_f1
+  valor: 0.5
+  custo_fn: 5
+  custo_fp: 1
+modelo:
+  nome: random_forest
+  params:
+    n_estimators: 300
+    min_samples_leaf: 5
+tuning:
+  n_trials: 30
+  espaco:
+    n_estimators:
+    - int
+    - 100
+    - 600
+    max_depth:
+    - int
+    - 3
+    - 20
+    min_samples_leaf:
+    - int
+    - 1
+    - 30
+    max_features:
+    - categorical
+    - sqrt
+    - log2
+    - 0.5
+tag: tune
+run_id: random_forest_aplicacao_comportamental_class_weight_tune_20261201_095104

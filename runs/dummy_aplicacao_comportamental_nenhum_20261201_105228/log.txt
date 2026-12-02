@@ -1,0 +1,16 @@
+[10:52:28] RUN dummy_aplicacao_comportamental_nenhum_20261201_105228
+[10:52:28] dev=(2400, 24) teste=(600, 24) | taxa inadimplência dev=0.313
+[10:52:28] modelo: DummyClassifier(random_state=42)
+[10:52:28] validação cruzada...
+[10:52:28]   fold  1: roc_auc=0.5000 (treino 0.5000)
+[10:52:28]   fold  2: roc_auc=0.5000 (treino 0.5000)
+[10:52:28]   fold  3: roc_auc=0.5000 (treino 0.5000)
+[10:52:28]   fold  4: roc_auc=0.5000 (treino 0.5000)
+[10:52:28]   fold  5: roc_auc=0.5000 (treino 0.5000)
+[10:52:28]   fold  6: roc_auc=0.5000 (treino 0.5000)
+[10:52:29]   fold  7: roc_auc=0.5000 (treino 0.5000)
+[10:52:29]   fold  8: roc_auc=0.5000 (treino 0.5000)
+[10:52:29]   fold  9: roc_auc=0.5000 (treino 0.5000)
+[10:52:29]   fold 10: roc_auc=0.5000 (treino 0.5000)
+[10:52:29] VALIDAÇÃO roc_auc=0.5000±0.0000 f1=0.4772 threshold=0.05
+[10:52:32] TESTE roc_auc=0.5000 f1=0.4772 recall=1.0000 precisao=0.3133

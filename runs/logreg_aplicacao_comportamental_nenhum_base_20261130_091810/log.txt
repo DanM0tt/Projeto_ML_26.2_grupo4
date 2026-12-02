@@ -1,0 +1,15 @@
+[09:45:50] RUN logreg_aplicacao_comportamental_nenhum_base_20261201_094550
+[09:45:50] dev=(2400, 24) teste=(600, 24) | taxa inadimplência dev=0.313
+[09:45:50] modelo: LogisticRegression(max_iter=2000, random_state=42)
+[09:45:50] validação cruzada...
+[09:45:51]   fold  1: roc_auc=0.7992 (treino 0.7929)
+[09:45:51]   fold  2: roc_auc=0.7945 (treino 0.7943)
+[09:45:51]   fold  3: roc_auc=0.7662 (treino 0.8018)
+[09:45:51]   fold  4: roc_auc=0.7950 (treino 0.7964)
+[09:45:52]   fold  5: roc_auc=0.7587 (treino 0.8035)
+[09:45:52]   fold  6: roc_auc=0.8111 (treino 0.7893)
+[09:45:52]   fold  7: roc_auc=0.7863 (treino 0.7963)
+[09:45:52]   fold  8: roc_auc=0.7658 (treino 0.8032)
+[09:45:52]   fold  9: roc_auc=0.7522 (treino 0.8055)
+[09:45:52]   fold 10: roc_auc=0.7814 (treino 0.7971)
+[09:45:52] VALIDAÇÃO roc_auc=0.7810±0.0195 f1=0.6120 threshold=0.36

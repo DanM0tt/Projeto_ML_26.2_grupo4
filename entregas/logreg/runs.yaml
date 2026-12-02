@@ -1,0 +1,19 @@
+modelo: logreg
+versao_dados: v1
+hipoteses:
+  base: logreg_aplicacao_comportamental_nenhum_base_20261130_091810
+  bal_class_weight: logreg_aplicacao_comportamental_class_weight_bal_class_weight_20261130_091811
+  bal_smote: logreg_aplicacao_comportamental_smote_bal_smote_20261130_091812
+  cen_aplicacao: logreg_aplicacao_nenhum_cen_aplicacao_20261130_091812
+  selecao: logreg_aplicacao_comportamental_nenhum_selecao_20261130_091813
+  macro: logreg_aplicacao_comportamental_nenhum_macro_20261130_091814
+  com_municipio: logreg_aplicacao_comportamental_nenhum_com_municipio_20261130_091815
+balanceamento_escolhido: nenhum
+balanceamento_sugerido_pela_regra: nenhum
+tunagem:
+  tunado:
+    tune: runs/logreg_aplicacao_comportamental_nenhum_tune_20261130_091816
+    run: logreg_aplicacao_comportamental_nenhum_tunado_20261130_091828
+  tunado_aplicacao:
+    tune: runs/logreg_aplicacao_nenhum_tune_20261130_091832
+    run: logreg_aplicacao_nenhum_tunado_aplicacao_20261130_091836

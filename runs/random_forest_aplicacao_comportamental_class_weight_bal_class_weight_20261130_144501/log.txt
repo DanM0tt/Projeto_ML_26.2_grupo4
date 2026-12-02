@@ -1,0 +1,16 @@
+[09:50:15] RUN random_forest_aplicacao_comportamental_class_weight_bal_class_weight_20261201_095015
+[09:50:15] dev=(2400, 24) teste=(600, 24) | taxa inadimplência dev=0.313
+[09:50:15] modelo: RandomForestClassifier(class_weight='balanced', min_samples_leaf=5,
+                       n_estimators=300, n_jobs=-1, random_state=42)
+[09:50:15] validação cruzada...
+[09:50:15]   fold  1: roc_auc=0.7843 (treino 0.8916)
+[09:50:16]   fold  2: roc_auc=0.8019 (treino 0.8924)
+[09:50:17]   fold  3: roc_auc=0.7901 (treino 0.8952)
+[09:50:18]   fold  4: roc_auc=0.8027 (treino 0.8865)
+[09:50:19]   fold  5: roc_auc=0.7783 (treino 0.8938)
+[09:50:19]   fold  6: roc_auc=0.8159 (treino 0.8913)
+[09:50:20]   fold  7: roc_auc=0.8002 (treino 0.8903)
+[09:50:21]   fold  8: roc_auc=0.7647 (treino 0.8997)
+[09:50:22]   fold  9: roc_auc=0.7716 (treino 0.9001)
+[09:50:22]   fold 10: roc_auc=0.8097 (treino 0.8869)
+[09:50:23] VALIDAÇÃO roc_auc=0.7919±0.0169 f1=0.6285 threshold=0.49

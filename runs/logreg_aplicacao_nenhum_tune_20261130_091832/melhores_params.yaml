@@ -1,0 +1,3 @@
+C: 0.09790336268196399
+penalty: l2
+solver: liblinear

@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+runs/*/modelo.joblib
+.DS_Store
+
+# dados da Praso (não versionados) e arquivos com previsões por cliente
+data/raw/
+data/splits.csv
+runs/*/oof.csv
+runs/*/preds_teste.csv

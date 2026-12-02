@@ -1,0 +1,4 @@
+hidden_layer_sizes: '16'
+alpha: 0.01986915919009163
+learning_rate_init: 0.011175724677051392
+batch_size: 32

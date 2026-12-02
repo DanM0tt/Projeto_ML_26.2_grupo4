@@ -1,0 +1,54 @@
+seed: 42
+versao_dados: v1
+dados:
+  clientes: data/raw/clientes.csv
+  pedidos: data/raw/pedidos.csv
+  splits: data/splits.csv
+  macro: data/external/macro_mensal.csv
+features:
+  cenario: aplicacao_comportamental
+  colunas: null
+  remover:
+  - municipio
+  macro: false
+balanceamento: nenhum
+validacao:
+  n_splits: 5
+  n_repeats: 2
+threshold:
+  estrategia: max_f1
+  valor: 0.5
+  custo_fn: 5
+  custo_fp: 1
+modelo:
+  nome: gboost
+  params:
+    learning_rate: 0.11039853794717923
+    max_iter: 181
+    max_depth: 3
+    min_samples_leaf: 77
+    l2_regularization: 0.00033725746042738544
+tuning:
+  n_trials: 30
+  espaco:
+    learning_rate:
+    - float_log
+    - 0.01
+    - 0.3
+    max_iter:
+    - int
+    - 100
+    - 600
+    max_depth:
+    - int
+    - 2
+    - 8
+    min_samples_leaf:
+    - int
+    - 10
+    - 100
+    l2_regularization:
+    - float_log
+    - 1.0e-06
+    - 10
+tag: tunado

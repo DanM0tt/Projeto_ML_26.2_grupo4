@@ -1,0 +1,20 @@
+modelo: mlp
+versao_dados: v1
+hipoteses:
+  base: mlp_aplicacao_comportamental_nenhum_base_20261130_232343
+  bal_smote: mlp_aplicacao_comportamental_smote_bal_smote_20261130_232347
+  cen_aplicacao: mlp_aplicacao_nenhum_cen_aplicacao_20261130_232359
+  selecao: mlp_aplicacao_comportamental_nenhum_selecao_20261130_232404
+  macro: mlp_aplicacao_comportamental_nenhum_macro_20261130_232408
+  com_municipio: mlp_aplicacao_comportamental_nenhum_com_municipio_20261130_232413
+balanceamento_escolhido: nenhum
+balanceamento_sugerido_pela_regra: nenhum
+tunagem:
+  tunado:
+    tune: runs/mlp_aplicacao_comportamental_nenhum_tune_20261130_232823
+    run: mlp_aplicacao_comportamental_nenhum_tunado_20261130_232913
+  tunado_aplicacao:
+    tune: runs/mlp_aplicacao_nenhum_tune_20261130_232918
+    run: mlp_aplicacao_nenhum_tunado_aplicacao_20261130_233009
+extras:
+  analise_mlp: entregas/mlp/analise_mlp

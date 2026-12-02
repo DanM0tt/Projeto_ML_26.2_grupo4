@@ -1,0 +1,2 @@
+[09:54:45] melhor roc_auc CV=0.7752 params={'n_estimators': 587, 'max_depth': 9, 'min_samples_leaf': 4, 'max_features': 0.5}
+[09:54:45] próximo passo: python executar.py --config runs/random_forest_aplicacao_class_weight_tune_20261201_095258/config_tunada.yaml --teste

@@ -1,0 +1,15 @@
+[09:47:35] RUN svm_aplicacao_comportamental_nenhum_macro_20261201_094735
+[09:47:35] dev=(2400, 27) teste=(600, 27) | taxa inadimplência dev=0.313
+[09:47:35] modelo: SVC(probability=True, random_state=42)
+[09:47:35] validação cruzada...
+[09:47:36]   fold  1: roc_auc=0.7883 (treino 0.8472)
+[09:47:36]   fold  2: roc_auc=0.7959 (treino 0.8513)
+[09:47:37]   fold  3: roc_auc=0.7700 (treino 0.8526)
+[09:47:38]   fold  4: roc_auc=0.7847 (treino 0.8503)
+[09:47:39]   fold  5: roc_auc=0.7667 (treino 0.8519)
+[09:47:40]   fold  6: roc_auc=0.7662 (treino 0.8538)
+[09:47:41]   fold  7: roc_auc=0.7860 (treino 0.8505)
+[09:47:41]   fold  8: roc_auc=0.7746 (treino 0.8524)
+[09:47:42]   fold  9: roc_auc=0.7602 (treino 0.8598)
+[09:47:43]   fold 10: roc_auc=0.7856 (treino 0.8456)
+[09:47:43] VALIDAÇÃO roc_auc=0.7778±0.0118 f1=0.6094 threshold=0.31

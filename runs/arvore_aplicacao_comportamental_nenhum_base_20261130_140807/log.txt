@@ -1,0 +1,15 @@
+[09:49:46] RUN arvore_aplicacao_comportamental_nenhum_base_20261201_094946
+[09:49:46] dev=(2400, 24) teste=(600, 24) | taxa inadimplência dev=0.313
+[09:49:46] modelo: DecisionTreeClassifier(max_depth=5, min_samples_leaf=20, random_state=42)
+[09:49:46] validação cruzada...
+[09:49:46]   fold  1: roc_auc=0.7248 (treino 0.7830)
+[09:49:46]   fold  2: roc_auc=0.7482 (treino 0.7735)
+[09:49:47]   fold  3: roc_auc=0.7209 (treino 0.7902)
+[09:49:47]   fold  4: roc_auc=0.7314 (treino 0.7814)
+[09:49:47]   fold  5: roc_auc=0.7396 (treino 0.7776)
+[09:49:47]   fold  6: roc_auc=0.7450 (treino 0.7761)
+[09:49:47]   fold  7: roc_auc=0.7531 (treino 0.7763)
+[09:49:47]   fold  8: roc_auc=0.7425 (treino 0.7859)
+[09:49:47]   fold  9: roc_auc=0.7149 (treino 0.7860)
+[09:49:47]   fold 10: roc_auc=0.7356 (treino 0.7743)
+[09:49:47] VALIDAÇÃO roc_auc=0.7356±0.0124 f1=0.5781 threshold=0.26

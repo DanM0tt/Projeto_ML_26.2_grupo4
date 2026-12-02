@@ -1,0 +1,27 @@
+# Configuração comum a TODOS os experimentos (não mudar sem combinar com o time)
+seed: 42
+versao_dados: v1                      # congelado pela Pessoa A (EDA: notebooks 01–03). Não mudar mais os dados.
+
+dados:
+  clientes: data/raw/clientes.csv
+  pedidos: data/raw/pedidos.csv
+  splits: data/splits.csv          # dev 80% / teste 20%, estratificado, fixo
+  macro: data/external/macro_mensal.csv   # Selic, IPCA 12m, inadimplência PJ (Banco Central)
+
+features:
+  cenario: aplicacao_comportamental   # aplicacao | aplicacao_comportamental
+  colunas: null                       # null = todas; ou lista de colunas (seleção de features)
+  remover: [municipio]                # decisão da EDA (01_eda): sem ganho de AUC e risco de discriminação geográfica
+  macro: false                        # true = junta indicadores macro do mês do 1º pedido
+
+balanceamento: nenhum                 # nenhum | class_weight | smote | undersampling
+
+validacao:
+  n_splits: 5
+  n_repeats: 2                        # 5x2 = 10 rodadas por modelo (base do teste estatístico)
+
+threshold:
+  estrategia: max_f1                  # max_f1 | custo | fixo
+  valor: 0.5                          # usado se estrategia = fixo
+  custo_fn: 5                         # usado se estrategia = custo
+  custo_fp: 1

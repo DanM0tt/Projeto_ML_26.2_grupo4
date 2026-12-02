@@ -1,0 +1,19 @@
+modelo: svm
+versao_dados: v1
+hipoteses:
+  base: svm_aplicacao_comportamental_nenhum_base_20261130_091900
+  bal_class_weight: svm_aplicacao_comportamental_class_weight_bal_class_weight_20261130_091907
+  bal_smote: svm_aplicacao_comportamental_smote_bal_smote_20261130_091916
+  cen_aplicacao: svm_aplicacao_nenhum_cen_aplicacao_20261130_091929
+  selecao: svm_aplicacao_comportamental_nenhum_selecao_20261130_091936
+  macro: svm_aplicacao_comportamental_nenhum_macro_20261130_091942
+  com_municipio: svm_aplicacao_comportamental_nenhum_com_municipio_20261130_091949
+balanceamento_escolhido: nenhum
+balanceamento_sugerido_pela_regra: nenhum
+tunagem:
+  tunado:
+    tune: runs/svm_aplicacao_comportamental_nenhum_tune_20261130_092000
+    run: svm_aplicacao_comportamental_nenhum_tunado_20261130_092040
+  tunado_aplicacao:
+    tune: runs/svm_aplicacao_nenhum_tune_20261130_092048
+    run: svm_aplicacao_nenhum_tunado_aplicacao_20261130_092127

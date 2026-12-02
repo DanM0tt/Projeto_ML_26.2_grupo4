@@ -1,0 +1,50 @@
+seed: 42
+versao_dados: v1
+dados:
+  clientes: data/raw/clientes.csv
+  pedidos: data/raw/pedidos.csv
+  splits: data/splits.csv
+  macro: data/external/macro_mensal.csv
+features:
+  cenario: aplicacao_comportamental
+  colunas: null
+  remover:
+  - municipio
+  macro: false
+balanceamento: nenhum
+validacao:
+  n_splits: 5
+  n_repeats: 2
+threshold:
+  estrategia: max_f1
+  valor: 0.5
+  custo_fn: 5
+  custo_fp: 1
+modelo:
+  nome: arvore
+  params:
+    max_depth: 18
+    min_samples_leaf: 44
+    criterion: entropy
+    ccp_alpha: 5.344076575060586e-07
+tuning:
+  n_trials: 30
+  espaco:
+    max_depth:
+    - int
+    - 2
+    - 20
+    min_samples_leaf:
+    - int
+    - 5
+    - 100
+    criterion:
+    - categorical
+    - gini
+    - entropy
+    ccp_alpha:
+    - float_log
+    - 1.0e-07
+    - 0.02
+tag: tunado
+run_id: arvore_aplicacao_comportamental_nenhum_tunado_20261201_094956

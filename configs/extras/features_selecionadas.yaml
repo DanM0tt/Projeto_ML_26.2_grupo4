@@ -1,0 +1,16 @@
+# Gerado por notebooks/03_selecao_features.ipynb (SFS forward, Regressão Logística, 5 folds no dev).
+# Usado no teste de hipótese "selecao" da bateria de cada modelo.
+features:
+  colunas:
+  - idade_cnpj_ord
+  - serasa_n_tipos_credores
+  - serasa_socio_negativado
+  - segmento_cliente
+  - natureza_juridica
+  - fonte_cliente
+  - cnae_divisao
+  - hist_valor_max
+  - hist_atraso_medio
+  - hist_n_pedidos
+  - hist_frac_atrasados
+tag: selecao_v1

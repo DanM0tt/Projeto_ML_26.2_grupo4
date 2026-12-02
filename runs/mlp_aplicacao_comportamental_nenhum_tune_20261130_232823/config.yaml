@@ -1,0 +1,56 @@
+seed: 42
+versao_dados: v1
+dados:
+  clientes: data/raw/clientes.csv
+  pedidos: data/raw/pedidos.csv
+  splits: data/splits.csv
+  macro: data/external/macro_mensal.csv
+features:
+  cenario: aplicacao_comportamental
+  colunas: null
+  remover:
+  - municipio
+  macro: false
+balanceamento: nenhum
+validacao:
+  n_splits: 5
+  n_repeats: 2
+threshold:
+  estrategia: max_f1
+  valor: 0.5
+  custo_fn: 5
+  custo_fp: 1
+modelo:
+  nome: mlp
+  params:
+    hidden_layer_sizes: 32-16
+    activation: relu
+    alpha: 0.01
+    learning_rate_init: 0.001
+    batch_size: 64
+tuning:
+  n_trials: 25
+  espaco:
+    hidden_layer_sizes:
+    - categorical
+    - '16'
+    - '32'
+    - '64'
+    - 32-16
+    - 64-32
+    - 128-64
+    alpha:
+    - float_log
+    - 1.0e-05
+    - 1
+    learning_rate_init:
+    - float_log
+    - 0.0001
+    - 0.1
+    batch_size:
+    - categorical
+    - 32
+    - 64
+    - 128
+tag: tune
+run_id: mlp_aplicacao_comportamental_nenhum_tune_20261201_095747

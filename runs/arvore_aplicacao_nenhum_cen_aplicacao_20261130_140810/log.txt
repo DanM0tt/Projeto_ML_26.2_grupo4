@@ -1,0 +1,15 @@
+[09:49:49] RUN arvore_aplicacao_nenhum_cen_aplicacao_20261201_094949
+[09:49:49] dev=(2400, 16) teste=(600, 16) | taxa inadimplência dev=0.313
+[09:49:49] modelo: DecisionTreeClassifier(max_depth=5, min_samples_leaf=20, random_state=42)
+[09:49:49] validação cruzada...
+[09:49:49]   fold  1: roc_auc=0.7134 (treino 0.7806)
+[09:49:49]   fold  2: roc_auc=0.7693 (treino 0.7669)
+[09:49:49]   fold  3: roc_auc=0.7195 (treino 0.7829)
+[09:49:49]   fold  4: roc_auc=0.7214 (treino 0.7686)
+[09:49:49]   fold  5: roc_auc=0.7453 (treino 0.7744)
+[09:49:49]   fold  6: roc_auc=0.7435 (treino 0.7733)
+[09:49:49]   fold  7: roc_auc=0.7536 (treino 0.7718)
+[09:49:49]   fold  8: roc_auc=0.7480 (treino 0.7746)
+[09:49:49]   fold  9: roc_auc=0.7075 (treino 0.7785)
+[09:49:49]   fold 10: roc_auc=0.7416 (treino 0.7682)
+[09:49:50] VALIDAÇÃO roc_auc=0.7363±0.0198 f1=0.5769 threshold=0.23

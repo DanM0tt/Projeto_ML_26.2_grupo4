@@ -1,0 +1,13 @@
+numericas:
+- idade_cnpj_ord
+- serasa_n_tipos_credores
+- serasa_socio_negativado
+- hist_valor_max
+- hist_atraso_medio
+- hist_n_pedidos
+- hist_frac_atrasados
+categoricas:
+- segmento_cliente
+- natureza_juridica
+- fonte_cliente
+- cnae_divisao

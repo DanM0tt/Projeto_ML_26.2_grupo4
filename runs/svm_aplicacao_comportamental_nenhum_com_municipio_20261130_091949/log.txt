@@ -1,0 +1,15 @@
+[09:47:43] RUN svm_aplicacao_comportamental_nenhum_com_municipio_20261201_094743
+[09:47:43] dev=(2400, 25) teste=(600, 25) | taxa inadimplência dev=0.313
+[09:47:43] modelo: SVC(probability=True, random_state=42)
+[09:47:43] validação cruzada...
+[09:47:45]   fold  1: roc_auc=0.8010 (treino 0.8533)
+[09:47:46]   fold  2: roc_auc=0.7941 (treino 0.8592)
+[09:47:47]   fold  3: roc_auc=0.7807 (treino 0.8591)
+[09:47:48]   fold  4: roc_auc=0.7958 (treino 0.8569)
+[09:47:49]   fold  5: roc_auc=0.7661 (treino 0.8597)
+[09:47:50]   fold  6: roc_auc=0.7739 (treino 0.8621)
+[09:47:51]   fold  7: roc_auc=0.7930 (treino 0.8573)
+[09:47:52]   fold  8: roc_auc=0.7724 (treino 0.8613)
+[09:47:53]   fold  9: roc_auc=0.7599 (treino 0.8627)
+[09:47:54]   fold 10: roc_auc=0.7912 (treino 0.8513)
+[09:47:54] VALIDAÇÃO roc_auc=0.7828±0.0141 f1=0.6165 threshold=0.31

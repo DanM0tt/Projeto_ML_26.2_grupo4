@@ -1,0 +1,12 @@
+# [Pessoa C] Random Forest – ensemble por bagging de árvores
+modelo:
+  nome: random_forest
+  params: {n_estimators: 300, min_samples_leaf: 5}
+
+tuning:
+  n_trials: 30
+  espaco:
+    n_estimators: [int, 100, 600]
+    max_depth: [int, 3, 20]
+    min_samples_leaf: [int, 1, 30]
+    max_features: [categorical, sqrt, log2, 0.5]

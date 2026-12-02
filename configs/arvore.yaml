@@ -1,0 +1,13 @@
+# [Pessoa C] Árvore de decisão única (Aula 5) – baseline interpretável da família de árvores.
+# Mostra o que o Random Forest (bagging) e o Gradient Boosting (boosting) ganham sobre uma árvore só.
+modelo:
+  nome: arvore
+  params: {max_depth: 5, min_samples_leaf: 20, criterion: gini}
+
+tuning:
+  n_trials: 30
+  espaco:
+    max_depth: [int, 2, 12]                 # profundidade: controla overfitting
+    min_samples_leaf: [int, 5, 100]         # mínimo de clientes por folha
+    criterion: [categorical, gini, entropy] # medida de impureza (Aula 5)
+    ccp_alpha: [float_log, 0.00001, 0.02]   # poda por custo-complexidade

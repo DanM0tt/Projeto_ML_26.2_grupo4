@@ -1,0 +1,16 @@
+[09:50:23] RUN random_forest_aplicacao_comportamental_smote_bal_smote_20261201_095023
+[09:50:23] dev=(2400, 24) teste=(600, 24) | taxa inadimplência dev=0.313
+[09:50:23] modelo: RandomForestClassifier(min_samples_leaf=5, n_estimators=300, n_jobs=-1,
+                       random_state=42)
+[09:50:23] validação cruzada...
+[09:50:24]   fold  1: roc_auc=0.7818 (treino 0.9008)
+[09:50:24]   fold  2: roc_auc=0.7931 (treino 0.8996)
+[09:50:25]   fold  3: roc_auc=0.7793 (treino 0.9042)
+[09:50:26]   fold  4: roc_auc=0.8006 (treino 0.8953)
+[09:50:27]   fold  5: roc_auc=0.7746 (treino 0.9036)
+[09:50:28]   fold  6: roc_auc=0.7961 (treino 0.8995)
+[09:50:29]   fold  7: roc_auc=0.7947 (treino 0.9001)
+[09:50:29]   fold  8: roc_auc=0.7607 (treino 0.9064)
+[09:50:30]   fold  9: roc_auc=0.7648 (treino 0.9068)
+[09:50:31]   fold 10: roc_auc=0.8080 (treino 0.8949)
+[09:50:31] VALIDAÇÃO roc_auc=0.7854±0.0157 f1=0.6162 threshold=0.44

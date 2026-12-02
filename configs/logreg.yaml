@@ -1,0 +1,11 @@
+# [Pessoa B] Regressão Logística – referência clássica em crédito (interpretável via coeficientes)
+modelo:
+  nome: logreg
+  params: {C: 1.0}
+
+tuning:
+  n_trials: 30
+  espaco:
+    C: [float_log, 0.001, 100]
+    penalty: [categorical, l1, l2]
+    solver: [categorical, liblinear]

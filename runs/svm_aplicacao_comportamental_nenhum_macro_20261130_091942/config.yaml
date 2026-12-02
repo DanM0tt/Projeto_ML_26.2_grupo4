@@ -1,0 +1,41 @@
+seed: 42
+versao_dados: v1
+dados:
+  clientes: data/raw/clientes.csv
+  pedidos: data/raw/pedidos.csv
+  splits: data/splits.csv
+  macro: data/external/macro_mensal.csv
+features:
+  cenario: aplicacao_comportamental
+  colunas: null
+  remover:
+  - municipio
+  macro: true
+balanceamento: nenhum
+validacao:
+  n_splits: 5
+  n_repeats: 2
+threshold:
+  estrategia: max_f1
+  valor: 0.5
+  custo_fn: 5
+  custo_fp: 1
+modelo:
+  nome: svm
+  params:
+    C: 1.0
+    kernel: rbf
+    gamma: scale
+tuning:
+  n_trials: 20
+  espaco:
+    C:
+    - float_log
+    - 0.01
+    - 100
+    gamma:
+    - float_log
+    - 0.0001
+    - 1
+tag: macro
+run_id: svm_aplicacao_comportamental_nenhum_macro_20261201_094735

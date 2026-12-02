@@ -1,0 +1,14 @@
+# [Pessoa D] Rede neural MLP (Aulas 7–9): camadas densas com ReLU, otimizador Adam,
+# regularização L2 (alpha) e early stopping. Precisa de escala (o pipeline já faz).
+# Não aceita class_weight: use balanceamento nenhum ou smote.
+modelo:
+  nome: mlp
+  params: {hidden_layer_sizes: "32-16", activation: relu, alpha: 0.01, learning_rate_init: 0.001, batch_size: 64}
+
+tuning:
+  n_trials: 25
+  espaco:
+    hidden_layer_sizes: [categorical, "16", "32", "64", "32-16", "64-32", "128-64"]
+    alpha: [float_log, 0.00001, 1]                 # regularização L2
+    learning_rate_init: [float_log, 0.0001, 0.01]
+    batch_size: [categorical, 32, 64, 128]

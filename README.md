@@ -85,20 +85,32 @@ Os notebooks rodam no Jupyter ou no Google Colab (a primeira célula encontra a 
 
 ## Organização
 
-| Pasta / arquivo | Conteúdo |
+```
+├── README.md · requirements.txt · rodar_tudo.sh
+├── executar.py · tunar.py · integrar.py · comparar.py · explicar.py · analise_mlp.py · gerar_relatorio_modelo.py
+│                       pontos de entrada (ficam na raiz porque importam uns aos outros e o pacote src/)
+├── src/                pipeline: leitura, engenharia de atributos, pré-processamento, modelos, validação,
+│                       rastreamento e relatórios
+├── configs/            configuração comum e de cada modelo                         → configs/README.md
+├── notebooks/          01–02 análise exploratória · 03 seleção de colunas · 04 integração · 05 explicabilidade
+├── scripts/            preparo dos dados (PDF → CSV, divisão dev/teste, dados do Banco Central)
+├── data/               dados externos públicos; os da Praso não são versionados    → data/README.md
+├── runs/               cada execução registrada (configuração, métricas, log)       → runs/README.md
+├── entregas/           relatório de cada modelo e explicabilidade                   → entregas/README.md
+├── results/final/      comparação entre os modelos e escolha                        → results/README.md
+└── docs/               relatório final e apresentação
+```
+
+| Ponto de entrada | Para que serve |
 |---|---|
-| `notebooks/01_eda.ipynb`, `02_eda_comportamental.ipynb` | análise exploratória do cadastro e do histórico de pedidos |
-| `notebooks/03_selecao_features.ipynb` | seleção sequencial de colunas |
-| `notebooks/04_integracao.ipynb` | comparação dos modelos, testes estatísticos e escolha |
-| `notebooks/05_explicabilidade.ipynb` | importância por permutação, PDP/ICE, razões de chances e LIME |
-| `src/` | pipeline: leitura, engenharia de atributos, pré-processamento, modelos, validação, rastreamento e relatórios |
-| `configs/` | configuração comum (`base.yaml`) e de cada modelo, com o espaço de busca do Optuna |
-| `executar.py`, `tunar.py`, `integrar.py`, `comparar.py`, `explicar.py`, `analise_mlp.py` | pontos de entrada |
-| `runs/<id>/` | cada execução: configuração, log, métricas de validação e de teste, resultados por rodada |
-| `entregas/<modelo>/` | relatório de cada modelo (HTML) e o registro das runs oficiais (`runs.yaml`) |
-| `entregas/explicabilidade/` | textos, figuras e tabelas da explicabilidade |
-| `results/final/` | leaderboard, testes estatísticos, curvas, pontos de corte e modelo escolhido, nos dois cenários |
-| `docs/` | relatório final e apresentação |
+| `executar.py` | roda um experimento (validação cruzada e, com `--teste`, o teste) e salva em `runs/` |
+| `tunar.py` | busca de hiperparâmetros com o Optuna |
+| `integrar.py` | junta os modelos, roda `comparar.py` e aplica a regra de escolha |
+| `comparar.py` | testes estatísticos e gráficos entre execuções |
+| `explicar.py` | explicabilidade de uma execução |
+| `analise_mlp.py` | análise extra da rede neural (sementes e curva de aprendizado) |
+| `gerar_relatorio_modelo.py` | relatório HTML de um modelo |
+| `rodar_tudo.sh` | reproduz o projeto inteiro |
 
 O código segue o fluxo de trabalho da Aula 10 (TrailKeeper): cada experimento é descrito por uma configuração YAML,
 passa pelo mesmo pipeline e fica salvo em `runs/<id>/`. Todo número do relatório sai de uma dessas execuções.

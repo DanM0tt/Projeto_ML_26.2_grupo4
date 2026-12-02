@@ -24,9 +24,10 @@ projeto escolhe a mais interpretável. O Gradient Boosting fica como alternativa
 
 Principais achados:
 
-- **O histórico de pedidos ajuda:** retirá-lo custa de 0,016 a 0,022 de AUC em cinco dos seis modelos. Como a base não
-  informa se os pedidos são anteriores à inadimplência, parte desse ganho pode ser vazamento. Por isso cada modelo foi
-  avaliado em dois cenários: só cadastro (clientes novos, sem esse risco) e cadastro com histórico (clientes
+- **O histórico de pedidos ajuda:** retirá-lo custa de 0,016 a 0,022 de AUC em cinco dos seis modelos. A inadimplência
+  se refere à última compra de cada cliente (confirmado com a monitoria) e todos os pedidos do histórico foram pagos, o
+  que indica que são compras anteriores a ela; sem a data da última compra, porém, isso não pode ser conferido pedido a
+  pedido. Cada modelo foi avaliado em dois cenários: só cadastro (clientes novos) e cadastro com histórico (clientes
   recorrentes).
 - **Balancear as classes não ajuda:** pesos por classe e SMOTE deslocam as probabilidades, mas não melhoram a ordenação.
 - **O ponto de corte pesa mais que o algoritmo:** com a Regressão Logística, o corte de 0,36 (máximo F1) aprova 64% dos

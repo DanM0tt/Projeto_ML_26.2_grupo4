@@ -67,11 +67,14 @@ def teste_estatistico(run_ids, metrica, saida: Path) -> str:
     txt = [f"# Teste estatístico – métrica: {metrica} (10 rodadas CV 5x2)\n"]
     txt.append("| run | média | dp |\n|---|---|---|")
     txt += [f"| {r} | {v.mean():.4f} | {v.std(ddof=1):.4f} |" for r, v in folds.items()]
-    if len(run_ids) >= 3:
-        est, p = friedmanchisquare(*folds.values())
-        txt.append(f"\n**Friedman**: estatística={est:.3f}, p={p:.4f} "
+    # o dummy (AUC 0,5 em todas as rodadas) fica na tabela, mas fora dos testes: incluí-lo tornaria o Friedman
+    # significativo por construção e aumentaria o número de comparações na correção de Holm
+    testados = [r for r in run_ids if yaml.safe_load(open(RUNS / r / "config.yaml", encoding="utf-8"))["modelo"]["nome"] != "dummy"]
+    if len(testados) >= 3:
+        est, p = friedmanchisquare(*(folds[r] for r in testados))
+        txt.append(f"\n**Friedman** (sem o dummy, {len(testados)} modelos): estatística={est:.3f}, p={p:.2e} "
                    f"-> {'há' if p < 0.05 else 'NÃO há'} diferença significativa (α=0,05)\n")
-    pares = list(combinations(run_ids, 2))
+    pares = list(combinations(testados, 2))
     ps = [wilcoxon(folds[a], folds[b]).pvalue for a, b in pares]
     txt.append("| A | B | média A − B | p Wilcoxon | p Holm | significativo? |\n|---|---|---|---|---|---|")
     for (a, b), p, ph in zip(pares, ps, holm(ps)):

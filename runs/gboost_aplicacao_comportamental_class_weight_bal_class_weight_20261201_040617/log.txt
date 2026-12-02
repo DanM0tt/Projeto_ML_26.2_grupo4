@@ -1,16 +1,16 @@
-[09:55:14] RUN gboost_aplicacao_comportamental_class_weight_bal_class_weight_20261201_095514
-[09:55:14] dev=(2400, 24) teste=(600, 24) | taxa inadimplência dev=0.313
-[09:55:14] modelo: HistGradientBoostingClassifier(class_weight='balanced', learning_rate=0.05,
+[04:06:17] RUN gboost_aplicacao_comportamental_class_weight_bal_class_weight_20261201_040617
+[04:06:17] dev=(2400, 24) teste=(600, 24) | taxa inadimplência dev=0.313
+[04:06:17] modelo: HistGradientBoostingClassifier(class_weight='balanced', learning_rate=0.05,
                                max_iter=300, random_state=42)
-[09:55:14] validação cruzada...
-[09:55:15]   fold  1: roc_auc=0.7628 (treino 0.9810)
-[09:55:16]   fold  2: roc_auc=0.7998 (treino 0.9800)
-[09:55:17]   fold  3: roc_auc=0.7679 (treino 0.9788)
-[09:55:18]   fold  4: roc_auc=0.7750 (treino 0.9795)
-[09:55:18]   fold  5: roc_auc=0.7674 (treino 0.9793)
-[09:55:19]   fold  6: roc_auc=0.7692 (treino 0.9790)
-[09:55:20]   fold  7: roc_auc=0.7816 (treino 0.9782)
-[09:55:21]   fold  8: roc_auc=0.7223 (treino 0.9820)
-[09:55:22]   fold  9: roc_auc=0.7582 (treino 0.9826)
-[09:55:23]   fold 10: roc_auc=0.7878 (treino 0.9777)
-[09:55:23] VALIDAÇÃO roc_auc=0.7692±0.0207 f1=0.5923 threshold=0.43
+[04:06:17] validação cruzada...
+[04:06:18]   fold  1: roc_auc=0.7628 (treino 0.9810)
+[04:06:20]   fold  2: roc_auc=0.7998 (treino 0.9800)
+[04:06:22]   fold  3: roc_auc=0.7679 (treino 0.9788)
+[04:06:24]   fold  4: roc_auc=0.7750 (treino 0.9795)
+[04:06:26]   fold  5: roc_auc=0.7674 (treino 0.9793)
+[04:06:27]   fold  6: roc_auc=0.7692 (treino 0.9790)
+[04:06:29]   fold  7: roc_auc=0.7816 (treino 0.9782)
+[04:06:30]   fold  8: roc_auc=0.7223 (treino 0.9820)
+[04:06:31]   fold  9: roc_auc=0.7582 (treino 0.9826)
+[04:06:33]   fold 10: roc_auc=0.7878 (treino 0.9777)
+[04:06:33] VALIDAÇÃO roc_auc=0.7692±0.0207 f1=0.5923 threshold=0.43

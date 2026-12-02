@@ -49,4 +49,4 @@ tuning:
     - 1.0e-06
     - 10
 tag: bal_class_weight
-run_id: gboost_aplicacao_comportamental_class_weight_bal_class_weight_20261201_095514
+run_id: gboost_aplicacao_comportamental_class_weight_bal_class_weight_20261201_040617

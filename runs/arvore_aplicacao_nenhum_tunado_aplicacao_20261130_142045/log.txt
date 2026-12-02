@@ -1,17 +1,17 @@
-[09:50:03] RUN arvore_aplicacao_nenhum_tunado_aplicacao_20261201_095003
-[09:50:03] dev=(2400, 16) teste=(600, 16) | taxa inadimplência dev=0.313
-[09:50:03] modelo: DecisionTreeClassifier(ccp_alpha=1.048582482371019e-06, criterion='entropy',
+[14:20:45] RUN arvore_aplicacao_nenhum_tunado_aplicacao_20261130_142045
+[14:20:45] dev=(2400, 16) teste=(600, 16) | taxa inadimplência dev=0.313
+[14:20:45] modelo: DecisionTreeClassifier(ccp_alpha=1.048582482371019e-06, criterion='entropy',
                        max_depth=20, min_samples_leaf=58, random_state=42)
-[09:50:03] validação cruzada...
-[09:50:03]   fold  1: roc_auc=0.7406 (treino 0.7793)
-[09:50:03]   fold  2: roc_auc=0.7549 (treino 0.7679)
-[09:50:03]   fold  3: roc_auc=0.7247 (treino 0.7765)
-[09:50:03]   fold  4: roc_auc=0.7672 (treino 0.7784)
-[09:50:04]   fold  5: roc_auc=0.7510 (treino 0.7800)
-[09:50:04]   fold  6: roc_auc=0.7625 (treino 0.7739)
-[09:50:04]   fold  7: roc_auc=0.7482 (treino 0.7812)
-[09:50:04]   fold  8: roc_auc=0.7489 (treino 0.7734)
-[09:50:04]   fold  9: roc_auc=0.7299 (treino 0.7815)
-[09:50:04]   fold 10: roc_auc=0.7672 (treino 0.7655)
-[09:50:04] VALIDAÇÃO roc_auc=0.7495±0.0146 f1=0.5859 threshold=0.27
-[09:50:07] TESTE roc_auc=0.7527 f1=0.5767 recall=0.6596 precisao=0.5124
+[14:20:45] validação cruzada...
+[14:20:46]   fold  1: roc_auc=0.7406 (treino 0.7793)
+[14:20:46]   fold  2: roc_auc=0.7549 (treino 0.7679)
+[14:20:46]   fold  3: roc_auc=0.7247 (treino 0.7765)
+[14:20:46]   fold  4: roc_auc=0.7672 (treino 0.7784)
+[14:20:46]   fold  5: roc_auc=0.7510 (treino 0.7800)
+[14:20:46]   fold  6: roc_auc=0.7625 (treino 0.7739)
+[14:20:46]   fold  7: roc_auc=0.7482 (treino 0.7812)
+[14:20:46]   fold  8: roc_auc=0.7489 (treino 0.7734)
+[14:20:46]   fold  9: roc_auc=0.7299 (treino 0.7815)
+[14:20:46]   fold 10: roc_auc=0.7672 (treino 0.7655)
+[14:20:46] VALIDAÇÃO roc_auc=0.7495±0.0146 f1=0.5859 threshold=0.27
+[14:20:48] TESTE roc_auc=0.7527 f1=0.5767 recall=0.6596 precisao=0.5124

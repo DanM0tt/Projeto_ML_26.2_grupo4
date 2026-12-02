@@ -24,12 +24,15 @@ projeto escolhe a mais interpretável. O Gradient Boosting fica como alternativa
 
 Principais achados:
 
-- **O histórico de pedidos ajuda:** retirá-lo custa de 0,016 a 0,022 de AUC em cinco dos seis modelos. Por isso cada
-  modelo foi avaliado em dois cenários: só cadastro (clientes novos) e cadastro com histórico (clientes recorrentes).
+- **O histórico de pedidos ajuda:** retirá-lo custa de 0,016 a 0,022 de AUC em cinco dos seis modelos. A inadimplência
+  se refere à última compra de cada cliente (confirmado com a monitoria) e todos os pedidos do histórico foram pagos, o
+  que indica que são compras anteriores a ela; sem a data da última compra, porém, isso não pode ser conferido pedido a
+  pedido. Cada modelo foi avaliado em dois cenários: só cadastro (clientes novos) e cadastro com histórico (clientes
+  recorrentes).
 - **Balancear as classes não ajuda:** pesos por classe e SMOTE deslocam as probabilidades, mas não melhoram a ordenação.
 - **O ponto de corte pesa mais que o algoritmo:** com a Regressão Logística, o corte de 0,36 (máximo F1) aprova 64% dos
-  clientes e deixa passar 106 inadimplentes a cada 1.000; o de 0,15 deixa passar 29, mas aprova só 30%. Trocar de modelo
-  muda esse número em no máximo 9.
+  clientes e deixa passar 106 inadimplentes a cada 1.000; o de 0,15 deixa passar 29, mas aprova só 30%. Trocar a
+  Regressão Logística pelo Gradient Boosting, aprovando a mesma fração de clientes, muda esse número em no máximo 9.
 
 O relatório completo está em [`docs/relatorio_final.pdf`](docs/relatorio_final.pdf) e a apresentação em
 [`docs/apresentacao.pdf`](docs/apresentacao.pdf).
@@ -71,8 +74,8 @@ Requer Python 3.10 ou mais recente e os dados em `data/raw/` (seção anterior).
 python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 
-# reproduz tudo: testes de hipótese e tunagem de cada modelo, análise da rede neural e integração
-bash rodar_tudo.sh                     # TRIALS=3 bash rodar_tudo.sh para um teste rápido
+# reproduz tudo: testes de hipótese e tunagem de cada modelo, análise da rede neural, integração e explicabilidade
+bash rodar_tudo.sh                     # TRIALS=3 bash rodar_tudo.sh para um teste rápido (apague runs/ e entregas/*/runs.yaml antes)
 
 # ou por partes
 python executar.py --config configs/logreg.yaml            # um experimento (validação cruzada)
@@ -81,7 +84,9 @@ python integrar.py                                         # compara os modelos 
 python explicar.py --run <id_da_run>                       # explicabilidade de uma run
 ```
 
-Os notebooks rodam no Jupyter ou no Google Colab (a primeira célula encontra a pasta do projeto).
+Os notebooks rodam no Jupyter ou no Google Colab (a primeira célula encontra a pasta do projeto, clonada em `/content`
+ou no Google Drive). Os notebooks de modelo (`notebooks/modelos/`) reaproveitam por padrão as execuções já salvas
+(`REFAZER_HIPOTESES` e `REFAZER_TUNAGEM` valem `False`) e, no fim, regeneram `entregas/<modelo>/relatorio_<modelo>.html`.
 
 ## Organização
 
@@ -93,6 +98,7 @@ Os notebooks rodam no Jupyter ou no Google Colab (a primeira célula encontra a 
 │                       rastreamento e relatórios
 ├── configs/            configuração comum e de cada modelo                         → configs/README.md
 ├── notebooks/          01–02 análise exploratória · 03 seleção de colunas · 04 integração · 05 explicabilidade
+│   └── modelos/        um notebook por modelo: testes de hipótese, tunagem, resultado e textos do relatório do modelo
 ├── scripts/            preparo dos dados (PDF → CSV, divisão dev/teste, dados do Banco Central)
 ├── data/               dados externos públicos; os da Praso não são versionados    → data/README.md
 ├── runs/               cada execução registrada (configuração, métricas, log)       → runs/README.md

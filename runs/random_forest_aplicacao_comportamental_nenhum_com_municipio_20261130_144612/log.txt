@@ -1,16 +1,16 @@
-[09:50:55] RUN random_forest_aplicacao_comportamental_nenhum_com_municipio_20261201_095055
-[09:50:56] dev=(2400, 25) teste=(600, 25) | taxa inadimplência dev=0.313
-[09:50:56] modelo: RandomForestClassifier(min_samples_leaf=5, n_estimators=300, n_jobs=-1,
+[14:46:12] RUN random_forest_aplicacao_comportamental_nenhum_com_municipio_20261130_144612
+[14:46:12] dev=(2400, 25) teste=(600, 25) | taxa inadimplência dev=0.313
+[14:46:12] modelo: RandomForestClassifier(min_samples_leaf=5, n_estimators=300, n_jobs=-1,
                        random_state=42)
-[09:50:56] validação cruzada...
-[09:50:56]   fold  1: roc_auc=0.7926 (treino 0.8947)
-[09:50:57]   fold  2: roc_auc=0.7996 (treino 0.8996)
-[09:50:58]   fold  3: roc_auc=0.7950 (treino 0.8928)
-[09:50:59]   fold  4: roc_auc=0.8049 (treino 0.8935)
-[09:51:00]   fold  5: roc_auc=0.7823 (treino 0.8982)
-[09:51:00]   fold  6: roc_auc=0.8151 (treino 0.8969)
-[09:51:01]   fold  7: roc_auc=0.7968 (treino 0.8969)
-[09:51:02]   fold  8: roc_auc=0.7617 (treino 0.8974)
-[09:51:03]   fold  9: roc_auc=0.7723 (treino 0.8986)
-[09:51:04]   fold 10: roc_auc=0.8047 (treino 0.8925)
-[09:51:04] VALIDAÇÃO roc_auc=0.7925±0.0162 f1=0.6245 threshold=0.34
+[14:46:12] validação cruzada...
+[14:46:13]   fold  1: roc_auc=0.7926 (treino 0.8947)
+[14:46:14]   fold  2: roc_auc=0.7996 (treino 0.8996)
+[14:46:15]   fold  3: roc_auc=0.7950 (treino 0.8928)
+[14:46:16]   fold  4: roc_auc=0.8049 (treino 0.8935)
+[14:46:18]   fold  5: roc_auc=0.7823 (treino 0.8982)
+[14:46:19]   fold  6: roc_auc=0.8151 (treino 0.8969)
+[14:46:20]   fold  7: roc_auc=0.7968 (treino 0.8969)
+[14:46:22]   fold  8: roc_auc=0.7617 (treino 0.8974)
+[14:46:24]   fold  9: roc_auc=0.7723 (treino 0.8986)
+[14:46:25]   fold 10: roc_auc=0.8047 (treino 0.8925)
+[14:46:26] VALIDAÇÃO roc_auc=0.7925±0.0162 f1=0.6245 threshold=0.34

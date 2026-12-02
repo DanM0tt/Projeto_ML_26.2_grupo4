@@ -39,4 +39,4 @@ tuning:
     - categorical
     - liblinear
 tag: bal_class_weight
-run_id: logreg_aplicacao_comportamental_class_weight_bal_class_weight_20261201_094552
+run_id: logreg_aplicacao_comportamental_class_weight_bal_class_weight_20261130_091811

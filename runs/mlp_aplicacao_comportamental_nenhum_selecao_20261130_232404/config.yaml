@@ -57,11 +57,11 @@ tuning:
     learning_rate_init:
     - float_log
     - 0.0001
-    - 0.1
+    - 0.01
     batch_size:
     - categorical
     - 32
     - 64
     - 128
 tag: selecao
-run_id: mlp_aplicacao_comportamental_nenhum_selecao_20261201_095735
+run_id: mlp_aplicacao_comportamental_nenhum_selecao_20261130_232404

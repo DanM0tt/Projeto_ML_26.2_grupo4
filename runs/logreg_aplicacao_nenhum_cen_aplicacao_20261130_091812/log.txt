@@ -1,15 +1,15 @@
-[09:45:54] RUN logreg_aplicacao_nenhum_cen_aplicacao_20261201_094554
-[09:45:54] dev=(2400, 16) teste=(600, 16) | taxa inadimplência dev=0.313
-[09:45:54] modelo: LogisticRegression(max_iter=2000, random_state=42)
-[09:45:54] validação cruzada...
-[09:45:54]   fold  1: roc_auc=0.7809 (treino 0.7766)
-[09:45:54]   fold  2: roc_auc=0.7775 (treino 0.7756)
-[09:45:55]   fold  3: roc_auc=0.7462 (treino 0.7865)
-[09:45:55]   fold  4: roc_auc=0.7755 (treino 0.7791)
-[09:45:55]   fold  5: roc_auc=0.7470 (treino 0.7862)
-[09:45:55]   fold  6: roc_auc=0.7802 (treino 0.7750)
-[09:45:55]   fold  7: roc_auc=0.7709 (treino 0.7797)
-[09:45:55]   fold  8: roc_auc=0.7630 (treino 0.7821)
-[09:45:55]   fold  9: roc_auc=0.7327 (treino 0.7900)
-[09:45:55]   fold 10: roc_auc=0.7730 (treino 0.7774)
-[09:45:55] VALIDAÇÃO roc_auc=0.7647±0.0169 f1=0.5961 threshold=0.30
+[09:18:12] RUN logreg_aplicacao_nenhum_cen_aplicacao_20261130_091812
+[09:18:13] dev=(2400, 16) teste=(600, 16) | taxa inadimplência dev=0.313
+[09:18:13] modelo: LogisticRegression(max_iter=2000, random_state=42)
+[09:18:13] validação cruzada...
+[09:18:13]   fold  1: roc_auc=0.7809 (treino 0.7766)
+[09:18:13]   fold  2: roc_auc=0.7775 (treino 0.7756)
+[09:18:13]   fold  3: roc_auc=0.7462 (treino 0.7865)
+[09:18:13]   fold  4: roc_auc=0.7755 (treino 0.7791)
+[09:18:13]   fold  5: roc_auc=0.7470 (treino 0.7862)
+[09:18:13]   fold  6: roc_auc=0.7802 (treino 0.7750)
+[09:18:13]   fold  7: roc_auc=0.7709 (treino 0.7797)
+[09:18:13]   fold  8: roc_auc=0.7630 (treino 0.7821)
+[09:18:13]   fold  9: roc_auc=0.7327 (treino 0.7900)
+[09:18:13]   fold 10: roc_auc=0.7730 (treino 0.7774)
+[09:18:13] VALIDAÇÃO roc_auc=0.7647±0.0169 f1=0.5961 threshold=0.30

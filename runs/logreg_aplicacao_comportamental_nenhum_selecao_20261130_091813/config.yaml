@@ -50,4 +50,4 @@ tuning:
     - categorical
     - liblinear
 tag: selecao
-run_id: logreg_aplicacao_comportamental_nenhum_selecao_20261201_094555
+run_id: logreg_aplicacao_comportamental_nenhum_selecao_20261130_091813

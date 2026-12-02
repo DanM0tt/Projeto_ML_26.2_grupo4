@@ -10,20 +10,14 @@
 | random_forest_aplicacao_comportamental_nenhum_tunado_20261130_145044 | 0.7922 | 0.0171 |
 | svm_aplicacao_comportamental_nenhum_tunado_20261130_092040 | 0.7862 | 0.0118 |
 
-**Friedman**: estatística=42.000, p=0.0000 -> há diferença significativa (α=0,05)
+**Friedman** (sem o dummy, 6 modelos): estatística=26.000, p=8.92e-05 -> há diferença significativa (α=0,05)
 
 | A | B | média A − B | p Wilcoxon | p Holm | significativo? |
 |---|---|---|---|---|---|
-| dummy_aplicacao_comportamental_nenhum_20261201_105228 | arvore_aplicacao_comportamental_nenhum_tunado_20261130_142036 | -0.2498 | 0.0020 | 0.0410 | sim |
-| dummy_aplicacao_comportamental_nenhum_20261201_105228 | gboost_aplicacao_comportamental_nenhum_tunado_20261201_041028 | -0.2943 | 0.0020 | 0.0410 | sim |
-| dummy_aplicacao_comportamental_nenhum_20261201_105228 | logreg_aplicacao_comportamental_nenhum_tunado_20261130_091828 | -0.2813 | 0.0020 | 0.0410 | sim |
-| dummy_aplicacao_comportamental_nenhum_20261201_105228 | mlp_aplicacao_comportamental_nenhum_tunado_20261130_232913 | -0.2875 | 0.0020 | 0.0410 | sim |
-| dummy_aplicacao_comportamental_nenhum_20261201_105228 | random_forest_aplicacao_comportamental_nenhum_tunado_20261130_145044 | -0.2922 | 0.0020 | 0.0410 | sim |
-| dummy_aplicacao_comportamental_nenhum_20261201_105228 | svm_aplicacao_comportamental_nenhum_tunado_20261130_092040 | -0.2862 | 0.0020 | 0.0410 | sim |
-| arvore_aplicacao_comportamental_nenhum_tunado_20261130_142036 | gboost_aplicacao_comportamental_nenhum_tunado_20261201_041028 | -0.0445 | 0.0020 | 0.0410 | sim |
+| arvore_aplicacao_comportamental_nenhum_tunado_20261130_142036 | gboost_aplicacao_comportamental_nenhum_tunado_20261201_041028 | -0.0445 | 0.0020 | 0.0293 | sim |
 | arvore_aplicacao_comportamental_nenhum_tunado_20261130_142036 | logreg_aplicacao_comportamental_nenhum_tunado_20261130_091828 | -0.0315 | 0.0059 | 0.0645 | não |
-| arvore_aplicacao_comportamental_nenhum_tunado_20261130_142036 | mlp_aplicacao_comportamental_nenhum_tunado_20261130_232913 | -0.0377 | 0.0020 | 0.0410 | sim |
-| arvore_aplicacao_comportamental_nenhum_tunado_20261130_142036 | random_forest_aplicacao_comportamental_nenhum_tunado_20261130_145044 | -0.0424 | 0.0020 | 0.0410 | sim |
+| arvore_aplicacao_comportamental_nenhum_tunado_20261130_142036 | mlp_aplicacao_comportamental_nenhum_tunado_20261130_232913 | -0.0377 | 0.0020 | 0.0293 | sim |
+| arvore_aplicacao_comportamental_nenhum_tunado_20261130_142036 | random_forest_aplicacao_comportamental_nenhum_tunado_20261130_145044 | -0.0424 | 0.0020 | 0.0293 | sim |
 | arvore_aplicacao_comportamental_nenhum_tunado_20261130_142036 | svm_aplicacao_comportamental_nenhum_tunado_20261130_092040 | -0.0364 | 0.0039 | 0.0469 | sim |
 | gboost_aplicacao_comportamental_nenhum_tunado_20261201_041028 | logreg_aplicacao_comportamental_nenhum_tunado_20261130_091828 | +0.0130 | 0.0137 | 0.1367 | não |
 | gboost_aplicacao_comportamental_nenhum_tunado_20261201_041028 | mlp_aplicacao_comportamental_nenhum_tunado_20261130_232913 | +0.0068 | 0.1309 | 0.7852 | não |

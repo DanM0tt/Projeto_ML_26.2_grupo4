@@ -1,2 +1,2 @@
-[09:48:41] melhor roc_auc CV=0.7893 params={'C': 30.596825593243505, 'gamma': 0.002465981689863275}
-[09:48:41] próximo passo: python executar.py --config runs/svm_aplicacao_comportamental_nenhum_tune_20261201_094755/config_tunada.yaml --teste
+[09:20:40] melhor roc_auc CV=0.7893 params={'C': 30.596825593243505, 'gamma': 0.002465981689863275}
+[09:20:40] próximo passo: python executar.py --config runs/svm_aplicacao_comportamental_nenhum_tune_20261130_092000/config_tunada.yaml --teste

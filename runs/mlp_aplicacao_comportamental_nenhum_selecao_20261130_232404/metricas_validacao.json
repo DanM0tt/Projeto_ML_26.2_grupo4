@@ -3,7 +3,7 @@
   "pr_auc_media": 0.6327433020780433,
   "ks_media": 0.467553307994903,
   "log_loss_media": 0.5074898116165165,
-  "brier_media": 0.16749432672231188,
+  "brier_media": 0.16749432672231185,
   "threshold_media": 0.32999999999999996,
   "acuracia_media": 0.7247916666666667,
   "acuracia_balanceada_media": 0.716279712725394,

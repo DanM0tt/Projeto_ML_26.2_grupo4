@@ -46,11 +46,11 @@ tuning:
     learning_rate_init:
     - float_log
     - 0.0001
-    - 0.1
+    - 0.01
     batch_size:
     - categorical
     - 32
     - 64
     - 128
 tag: bal_smote
-run_id: mlp_aplicacao_comportamental_smote_bal_smote_20261201_095723
+run_id: mlp_aplicacao_comportamental_smote_bal_smote_20261130_232347

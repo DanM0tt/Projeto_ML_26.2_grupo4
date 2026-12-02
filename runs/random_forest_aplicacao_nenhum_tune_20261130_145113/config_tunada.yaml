@@ -11,7 +11,7 @@ features:
   remover:
   - municipio
   macro: false
-balanceamento: class_weight
+balanceamento: nenhum
 validacao:
   n_splits: 5
   n_repeats: 2
@@ -23,8 +23,8 @@ threshold:
 modelo:
   nome: random_forest
   params:
-    n_estimators: 587
-    min_samples_leaf: 4
+    n_estimators: 483
+    min_samples_leaf: 1
     max_depth: 9
     max_features: 0.5
 tuning:

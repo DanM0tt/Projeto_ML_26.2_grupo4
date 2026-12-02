@@ -39,4 +39,4 @@ tuning:
     - categorical
     - liblinear
 tag: macro
-run_id: logreg_aplicacao_comportamental_nenhum_macro_20261201_094556
+run_id: logreg_aplicacao_comportamental_nenhum_macro_20261130_091814

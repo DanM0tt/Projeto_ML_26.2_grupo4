@@ -1,15 +1,15 @@
-[09:46:52] RUN svm_aplicacao_comportamental_class_weight_bal_class_weight_20261201_094652
-[09:46:52] dev=(2400, 24) teste=(600, 24) | taxa inadimplência dev=0.313
-[09:46:52] modelo: SVC(class_weight='balanced', probability=True, random_state=42)
-[09:46:52] validação cruzada...
-[09:46:53]   fold  1: roc_auc=0.7840 (treino 0.8572)
-[09:46:54]   fold  2: roc_auc=0.7997 (treino 0.8567)
-[09:46:54]   fold  3: roc_auc=0.7800 (treino 0.8590)
-[09:46:55]   fold  4: roc_auc=0.7979 (treino 0.8567)
-[09:46:56]   fold  5: roc_auc=0.7810 (treino 0.8596)
-[09:46:58]   fold  6: roc_auc=0.8012 (treino 0.8584)
-[09:46:59]   fold  7: roc_auc=0.7938 (treino 0.8586)
-[09:47:00]   fold  8: roc_auc=0.7669 (treino 0.8589)
-[09:47:01]   fold  9: roc_auc=0.7666 (treino 0.8651)
-[09:47:02]   fold 10: roc_auc=0.7907 (treino 0.8528)
-[09:47:02] VALIDAÇÃO roc_auc=0.7862±0.0127 f1=0.6138 threshold=0.36
+[09:19:07] RUN svm_aplicacao_comportamental_class_weight_bal_class_weight_20261130_091907
+[09:19:07] dev=(2400, 24) teste=(600, 24) | taxa inadimplência dev=0.313
+[09:19:07] modelo: SVC(class_weight='balanced', probability=True, random_state=42)
+[09:19:07] validação cruzada...
+[09:19:08]   fold  1: roc_auc=0.7840 (treino 0.8572)
+[09:19:08]   fold  2: roc_auc=0.7997 (treino 0.8567)
+[09:19:09]   fold  3: roc_auc=0.7800 (treino 0.8590)
+[09:19:10]   fold  4: roc_auc=0.7979 (treino 0.8567)
+[09:19:10]   fold  5: roc_auc=0.7810 (treino 0.8596)
+[09:19:11]   fold  6: roc_auc=0.8012 (treino 0.8584)
+[09:19:12]   fold  7: roc_auc=0.7938 (treino 0.8586)
+[09:19:14]   fold  8: roc_auc=0.7669 (treino 0.8589)
+[09:19:14]   fold  9: roc_auc=0.7666 (treino 0.8651)
+[09:19:15]   fold 10: roc_auc=0.7907 (treino 0.8528)
+[09:19:16] VALIDAÇÃO roc_auc=0.7862±0.0127 f1=0.6138 threshold=0.36

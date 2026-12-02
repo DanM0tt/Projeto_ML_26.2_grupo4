@@ -1,2 +1,2 @@
-[09:58:53] melhor roc_auc CV=0.7715 params={'hidden_layer_sizes': '16', 'alpha': 0.01986915919009163, 'learning_rate_init': 0.011175724677051392, 'batch_size': 32}
-[09:58:53] próximo passo: python executar.py --config runs/mlp_aplicacao_nenhum_tune_20261201_095823/config_tunada.yaml --teste
+[23:30:09] melhor roc_auc CV=0.7715 params={'hidden_layer_sizes': '16', 'alpha': 0.01986915919009163, 'learning_rate_init': 0.011175724677051392, 'batch_size': 32}
+[23:30:09] próximo passo: python executar.py --config runs/mlp_aplicacao_nenhum_tune_20261130_232918/config_tunada.yaml --teste

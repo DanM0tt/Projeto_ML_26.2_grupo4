@@ -1,16 +1,16 @@
-[09:55:23] RUN gboost_aplicacao_comportamental_smote_bal_smote_20261201_095523
-[09:55:23] dev=(2400, 24) teste=(600, 24) | taxa inadimplência dev=0.313
-[09:55:23] modelo: HistGradientBoostingClassifier(learning_rate=0.05, max_iter=300,
+[04:06:33] RUN gboost_aplicacao_comportamental_smote_bal_smote_20261201_040633
+[04:06:33] dev=(2400, 24) teste=(600, 24) | taxa inadimplência dev=0.313
+[04:06:33] modelo: HistGradientBoostingClassifier(learning_rate=0.05, max_iter=300,
                                random_state=42)
-[09:55:23] validação cruzada...
-[09:55:24]   fold  1: roc_auc=0.7681 (treino 0.9808)
-[09:55:25]   fold  2: roc_auc=0.7999 (treino 0.9819)
-[09:55:26]   fold  3: roc_auc=0.7605 (treino 0.9790)
-[09:55:27]   fold  4: roc_auc=0.7671 (treino 0.9793)
-[09:55:28]   fold  5: roc_auc=0.7739 (treino 0.9829)
-[09:55:29]   fold  6: roc_auc=0.7761 (treino 0.9809)
-[09:55:30]   fold  7: roc_auc=0.7798 (treino 0.9783)
-[09:55:31]   fold  8: roc_auc=0.7277 (treino 0.9834)
-[09:55:32]   fold  9: roc_auc=0.7570 (treino 0.9844)
-[09:55:33]   fold 10: roc_auc=0.7917 (treino 0.9787)
-[09:55:33] VALIDAÇÃO roc_auc=0.7702±0.0199 f1=0.5947 threshold=0.27
+[04:06:33] validação cruzada...
+[04:06:35]   fold  1: roc_auc=0.7693 (treino 0.9812)
+[04:06:38]   fold  2: roc_auc=0.8042 (treino 0.9833)
+[04:06:40]   fold  3: roc_auc=0.7635 (treino 0.9797)
+[04:06:42]   fold  4: roc_auc=0.7694 (treino 0.9799)
+[04:06:44]   fold  5: roc_auc=0.7624 (treino 0.9825)
+[04:06:46]   fold  6: roc_auc=0.7693 (treino 0.9818)
+[04:06:47]   fold  7: roc_auc=0.7735 (treino 0.9781)
+[04:06:50]   fold  8: roc_auc=0.7291 (treino 0.9824)
+[04:06:52]   fold  9: roc_auc=0.7629 (treino 0.9856)
+[04:06:55]   fold 10: roc_auc=0.7877 (treino 0.9790)
+[04:06:55] VALIDAÇÃO roc_auc=0.7691±0.0192 f1=0.5929 threshold=0.29

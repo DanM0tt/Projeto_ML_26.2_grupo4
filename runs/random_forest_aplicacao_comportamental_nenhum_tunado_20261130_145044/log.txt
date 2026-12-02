@@ -1,0 +1,17 @@
+[14:50:44] RUN random_forest_aplicacao_comportamental_nenhum_tunado_20261130_145044
+[14:50:45] dev=(2400, 24) teste=(600, 24) | taxa inadimplência dev=0.313
+[14:50:45] modelo: RandomForestClassifier(max_depth=11, max_features='log2', min_samples_leaf=3,
+                       n_estimators=584, n_jobs=-1, random_state=42)
+[14:50:45] validação cruzada...
+[14:50:47]   fold  1: roc_auc=0.7909 (treino 0.8975)
+[14:50:50]   fold  2: roc_auc=0.8067 (treino 0.8973)
+[14:50:52]   fold  3: roc_auc=0.7888 (treino 0.8962)
+[14:50:54]   fold  4: roc_auc=0.8036 (treino 0.8941)
+[14:50:56]   fold  5: roc_auc=0.7764 (treino 0.8988)
+[14:50:58]   fold  6: roc_auc=0.8164 (treino 0.8951)
+[14:51:01]   fold  7: roc_auc=0.7934 (treino 0.8989)
+[14:51:04]   fold  8: roc_auc=0.7624 (treino 0.9006)
+[14:51:06]   fold  9: roc_auc=0.7752 (treino 0.9000)
+[14:51:08]   fold 10: roc_auc=0.8083 (treino 0.8925)
+[14:51:08] VALIDAÇÃO roc_auc=0.7922±0.0171 f1=0.6254 threshold=0.32
+[14:51:13] TESTE roc_auc=0.7911 f1=0.5822 recall=0.6968 precisao=0.5000

@@ -1,2 +1,2 @@
-[09:50:03] melhor roc_auc CV=0.7477 params={'max_depth': 20, 'min_samples_leaf': 58, 'criterion': 'entropy', 'ccp_alpha': 1.048582482371019e-06}
-[09:50:03] próximo passo: python executar.py --config runs/arvore_aplicacao_nenhum_tune_20261201_094959/config_tunada.yaml --teste
+[14:20:45] melhor roc_auc CV=0.7477 params={'max_depth': 20, 'min_samples_leaf': 58, 'criterion': 'entropy', 'ccp_alpha': 1.048582482371019e-06}
+[14:20:45] próximo passo: python executar.py --config runs/arvore_aplicacao_nenhum_tune_20261130_142039/config_tunada.yaml --teste

@@ -20,6 +20,6 @@
   "roc_auc_ic95_sup": 0.791348357709731,
   "pr_auc_ic95_inf": 0.5060682878604603,
   "pr_auc_ic95_sup": 0.6530824063450614,
-  "tempo_treino_s": 0.027091047999988405,
-  "tempo_inferencia_ms_por_1000": 9.876563333364174
+  "tempo_treino_s": 0.030516559000261623,
+  "tempo_inferencia_ms_por_1000": 14.712648333746378
 }

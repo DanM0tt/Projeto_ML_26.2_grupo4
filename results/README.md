@@ -7,7 +7,7 @@ Gerado por `integrar.py` (ou `notebooks/04_integracao.ipynb`) a partir das entre
 | `completo/` | cenário cadastro + histórico |
 | `aplicacao/` | cenário só cadastro (clientes novos) |
 | `<cenário>/leaderboard.md` e `.csv` | métricas de todos os modelos na validação e no teste |
-| `<cenário>/teste_estatistico_roc_auc.md` | teste de Friedman e comparações de Wilcoxon com correção de Holm |
+| `<cenário>/teste_estatistico_roc_auc.md` | teste de Friedman e comparações de Wilcoxon com correção de Holm entre os seis modelos (o dummy aparece na tabela, mas fica fora dos testes) |
 | `<cenário>/escolha_modelo.md` e `modelo_escolhido.txt` | aplicação da regra de escolha e a pasta de `runs/` do modelo escolhido |
 | `<cenário>/boxplot_roc_auc.png`, `curvas_teste.png` | AUC nas 10 rodadas; curvas ROC e precisão-recall no teste |
 | `hipoteses_todos.csv` | resultado dos testes de hipótese de todos os modelos |

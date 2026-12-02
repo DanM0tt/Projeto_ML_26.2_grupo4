@@ -38,4 +38,4 @@ tuning:
     - categorical
     - liblinear
 tag: com_municipio
-run_id: logreg_aplicacao_comportamental_nenhum_com_municipio_20261201_094557
+run_id: logreg_aplicacao_comportamental_nenhum_com_municipio_20261130_091815

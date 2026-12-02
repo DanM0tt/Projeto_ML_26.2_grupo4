@@ -39,4 +39,4 @@ tuning:
     - categorical
     - liblinear
 tag: bal_smote
-run_id: logreg_aplicacao_comportamental_smote_bal_smote_20261201_094553
+run_id: logreg_aplicacao_comportamental_smote_bal_smote_20261130_091812

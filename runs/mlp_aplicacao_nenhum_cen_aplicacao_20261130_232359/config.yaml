@@ -46,11 +46,11 @@ tuning:
     learning_rate_init:
     - float_log
     - 0.0001
-    - 0.1
+    - 0.01
     batch_size:
     - categorical
     - 32
     - 64
     - 128
 tag: cen_aplicacao
-run_id: mlp_aplicacao_nenhum_cen_aplicacao_20261201_095732
+run_id: mlp_aplicacao_nenhum_cen_aplicacao_20261130_232359

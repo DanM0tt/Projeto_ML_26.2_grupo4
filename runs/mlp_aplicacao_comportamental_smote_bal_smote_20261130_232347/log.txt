@@ -1,17 +1,17 @@
-[09:57:23] RUN mlp_aplicacao_comportamental_smote_bal_smote_20261201_095723
-[09:57:23] dev=(2400, 24) teste=(600, 24) | taxa inadimplência dev=0.313
-[09:57:23] modelo: MLPClassifier(alpha=0.01, batch_size=64, early_stopping=True,
+[23:23:47] RUN mlp_aplicacao_comportamental_smote_bal_smote_20261130_232347
+[23:23:48] dev=(2400, 24) teste=(600, 24) | taxa inadimplência dev=0.313
+[23:23:48] modelo: MLPClassifier(alpha=0.01, batch_size=64, early_stopping=True,
               hidden_layer_sizes=(32, 16), max_iter=500, n_iter_no_change=20,
               random_state=42)
-[09:57:23] validação cruzada...
-[09:57:24]   fold  1: roc_auc=0.7611 (treino 0.8970)
-[09:57:25]   fold  2: roc_auc=0.7922 (treino 0.9014)
-[09:57:26]   fold  3: roc_auc=0.7725 (treino 0.9095)
-[09:57:26]   fold  4: roc_auc=0.7746 (treino 0.8950)
-[09:57:27]   fold  5: roc_auc=0.7583 (treino 0.8804)
-[09:57:28]   fold  6: roc_auc=0.7678 (treino 0.9281)
-[09:57:29]   fold  7: roc_auc=0.7775 (treino 0.9087)
-[09:57:30]   fold  8: roc_auc=0.7322 (treino 0.9092)
-[09:57:31]   fold  9: roc_auc=0.7405 (treino 0.9201)
-[09:57:32]   fold 10: roc_auc=0.7797 (treino 0.8831)
-[09:57:32] VALIDAÇÃO roc_auc=0.7656±0.0182 f1=0.5889 threshold=0.47
+[23:23:48] validação cruzada...
+[23:23:48]   fold  1: roc_auc=0.7585 (treino 0.9073)
+[23:23:50]   fold  2: roc_auc=0.7752 (treino 0.9272)
+[23:23:51]   fold  3: roc_auc=0.7711 (treino 0.9091)
+[23:23:52]   fold  4: roc_auc=0.7707 (treino 0.8968)
+[23:23:53]   fold  5: roc_auc=0.7587 (treino 0.8804)
+[23:23:54]   fold  6: roc_auc=0.7611 (treino 0.9254)
+[23:23:55]   fold  7: roc_auc=0.7692 (treino 0.9245)
+[23:23:57]   fold  8: roc_auc=0.7221 (treino 0.9225)
+[23:23:58]   fold  9: roc_auc=0.7473 (treino 0.9124)
+[23:23:59]   fold 10: roc_auc=0.7687 (treino 0.9051)
+[23:23:59] VALIDAÇÃO roc_auc=0.7603±0.0158 f1=0.5900 threshold=0.44

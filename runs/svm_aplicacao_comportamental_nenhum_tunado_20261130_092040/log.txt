@@ -1,17 +1,17 @@
-[09:48:41] RUN svm_aplicacao_comportamental_nenhum_tunado_20261201_094841
-[09:48:42] dev=(2400, 24) teste=(600, 24) | taxa inadimplência dev=0.313
-[09:48:42] modelo: SVC(C=30.596825593243505, gamma=0.002465981689863275, probability=True,
+[09:20:40] RUN svm_aplicacao_comportamental_nenhum_tunado_20261130_092040
+[09:20:40] dev=(2400, 24) teste=(600, 24) | taxa inadimplência dev=0.313
+[09:20:40] modelo: SVC(C=30.596825593243505, gamma=0.002465981689863275, probability=True,
     random_state=42)
-[09:48:42] validação cruzada...
-[09:48:42]   fold  1: roc_auc=0.7979 (treino 0.8209)
-[09:48:43]   fold  2: roc_auc=0.7977 (treino 0.8215)
-[09:48:44]   fold  3: roc_auc=0.7817 (treino 0.8273)
-[09:48:44]   fold  4: roc_auc=0.7980 (treino 0.8236)
-[09:48:45]   fold  5: roc_auc=0.7711 (treino 0.8270)
-[09:48:46]   fold  6: roc_auc=0.7986 (treino 0.8186)
-[09:48:47]   fold  7: roc_auc=0.7867 (treino 0.8250)
-[09:48:48]   fold  8: roc_auc=0.7767 (treino 0.8278)
-[09:48:49]   fold  9: roc_auc=0.7674 (treino 0.8308)
-[09:48:50]   fold 10: roc_auc=0.7858 (treino 0.8225)
-[09:48:50] VALIDAÇÃO roc_auc=0.7862±0.0118 f1=0.6140 threshold=0.35
-[09:48:54] TESTE roc_auc=0.7812 f1=0.6127 recall=0.6649 precisao=0.5682
+[09:20:40] validação cruzada...
+[09:20:40]   fold  1: roc_auc=0.7979 (treino 0.8209)
+[09:20:40]   fold  2: roc_auc=0.7977 (treino 0.8215)
+[09:20:41]   fold  3: roc_auc=0.7817 (treino 0.8273)
+[09:20:41]   fold  4: roc_auc=0.7980 (treino 0.8236)
+[09:20:42]   fold  5: roc_auc=0.7711 (treino 0.8270)
+[09:20:43]   fold  6: roc_auc=0.7986 (treino 0.8186)
+[09:20:44]   fold  7: roc_auc=0.7867 (treino 0.8250)
+[09:20:45]   fold  8: roc_auc=0.7767 (treino 0.8278)
+[09:20:45]   fold  9: roc_auc=0.7674 (treino 0.8308)
+[09:20:46]   fold 10: roc_auc=0.7858 (treino 0.8225)
+[09:20:46] VALIDAÇÃO roc_auc=0.7862±0.0118 f1=0.6140 threshold=0.35
+[09:20:48] TESTE roc_auc=0.7812 f1=0.6127 recall=0.6649 precisao=0.5682

@@ -1,2 +1,2 @@
-[09:46:15] melhor roc_auc CV=0.7835 params={'C': 3.0863819818035108, 'penalty': 'l1', 'solver': 'liblinear'}
-[09:46:15] próximo passo: python executar.py --config runs/logreg_aplicacao_comportamental_nenhum_tune_20261201_094558/config_tunada.yaml --teste
+[09:18:28] melhor roc_auc CV=0.7835 params={'C': 3.0863819818035108, 'penalty': 'l1', 'solver': 'liblinear'}
+[09:18:28] próximo passo: python executar.py --config runs/logreg_aplicacao_comportamental_nenhum_tune_20261130_091816/config_tunada.yaml --teste

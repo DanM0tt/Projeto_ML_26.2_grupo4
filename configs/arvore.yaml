@@ -7,7 +7,8 @@ modelo:
 tuning:
   n_trials: 30
   espaco:
-    max_depth: [int, 2, 12]                 # profundidade: controla overfitting
+    # faixas ampliadas após a 1ª tunagem (max_depth era 2–12 e ccp_alpha começava em 1e-5): ver relatorio_arvore.html
+    max_depth: [int, 2, 20]                 # profundidade: controla overfitting
     min_samples_leaf: [int, 5, 100]         # mínimo de clientes por folha
     criterion: [categorical, gini, entropy] # medida de impureza (Aula 5)
-    ccp_alpha: [float_log, 0.00001, 0.02]   # poda por custo-complexidade
+    ccp_alpha: [float_log, 0.0000001, 0.02] # poda por custo-complexidade

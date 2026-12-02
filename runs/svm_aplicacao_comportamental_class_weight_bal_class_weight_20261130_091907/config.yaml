@@ -38,4 +38,4 @@ tuning:
     - 0.0001
     - 1
 tag: bal_class_weight
-run_id: svm_aplicacao_comportamental_class_weight_bal_class_weight_20261201_094652
+run_id: svm_aplicacao_comportamental_class_weight_bal_class_weight_20261130_091907

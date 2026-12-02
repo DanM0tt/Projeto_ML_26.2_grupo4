@@ -1,2 +1,2 @@
-[09:57:13] melhor roc_auc CV=0.7795 params={'learning_rate': 0.018070374869974613, 'max_iter': 312, 'max_depth': 4, 'min_samples_leaf': 51, 'l2_regularization': 3.169850448915276e-05}
-[09:57:13] próximo passo: python executar.py --config runs/gboost_aplicacao_nenhum_tune_20261201_095643/config_tunada.yaml --teste
+[04:11:53] melhor roc_auc CV=0.7795 params={'learning_rate': 0.018070374869974613, 'max_iter': 312, 'max_depth': 4, 'min_samples_leaf': 51, 'l2_regularization': 3.169850448915276e-05}
+[04:11:53] próximo passo: python executar.py --config runs/gboost_aplicacao_nenhum_tune_20261201_041035/config_tunada.yaml --teste

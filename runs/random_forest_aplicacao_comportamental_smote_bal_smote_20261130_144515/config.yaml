@@ -46,4 +46,4 @@ tuning:
     - log2
     - 0.5
 tag: bal_smote
-run_id: random_forest_aplicacao_comportamental_smote_bal_smote_20261201_095023
+run_id: random_forest_aplicacao_comportamental_smote_bal_smote_20261130_144515

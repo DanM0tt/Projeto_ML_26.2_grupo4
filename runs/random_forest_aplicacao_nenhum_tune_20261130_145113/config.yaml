@@ -11,7 +11,7 @@ features:
   remover:
   - municipio
   macro: false
-balanceamento: class_weight
+balanceamento: nenhum
 validacao:
   n_splits: 5
   n_repeats: 2
@@ -46,4 +46,4 @@ tuning:
     - log2
     - 0.5
 tag: tune
-run_id: random_forest_aplicacao_class_weight_tune_20261201_095258
+run_id: random_forest_aplicacao_nenhum_tune_20261130_145113

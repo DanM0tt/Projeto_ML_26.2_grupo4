@@ -1,15 +1,15 @@
-[09:49:50] RUN arvore_aplicacao_comportamental_nenhum_macro_20261201_094950
-[09:49:50] dev=(2400, 27) teste=(600, 27) | taxa inadimplência dev=0.313
-[09:49:50] modelo: DecisionTreeClassifier(max_depth=5, min_samples_leaf=20, random_state=42)
-[09:49:50] validação cruzada...
-[09:49:50]   fold  1: roc_auc=0.7248 (treino 0.7830)
-[09:49:50]   fold  2: roc_auc=0.7467 (treino 0.7748)
-[09:49:50]   fold  3: roc_auc=0.7167 (treino 0.7910)
-[09:49:50]   fold  4: roc_auc=0.7335 (treino 0.7800)
-[09:49:50]   fold  5: roc_auc=0.7399 (treino 0.7777)
-[09:49:51]   fold  6: roc_auc=0.7450 (treino 0.7761)
-[09:49:51]   fold  7: roc_auc=0.7527 (treino 0.7765)
-[09:49:51]   fold  8: roc_auc=0.7417 (treino 0.7860)
-[09:49:51]   fold  9: roc_auc=0.7149 (treino 0.7860)
-[09:49:51]   fold 10: roc_auc=0.7356 (treino 0.7743)
-[09:49:51] VALIDAÇÃO roc_auc=0.7351±0.0128 f1=0.5779 threshold=0.26
+[14:08:11] RUN arvore_aplicacao_comportamental_nenhum_macro_20261130_140811
+[14:08:11] dev=(2400, 27) teste=(600, 27) | taxa inadimplência dev=0.313
+[14:08:11] modelo: DecisionTreeClassifier(max_depth=5, min_samples_leaf=20, random_state=42)
+[14:08:11] validação cruzada...
+[14:08:11]   fold  1: roc_auc=0.7248 (treino 0.7830)
+[14:08:11]   fold  2: roc_auc=0.7467 (treino 0.7748)
+[14:08:11]   fold  3: roc_auc=0.7167 (treino 0.7910)
+[14:08:12]   fold  4: roc_auc=0.7335 (treino 0.7800)
+[14:08:12]   fold  5: roc_auc=0.7399 (treino 0.7777)
+[14:08:12]   fold  6: roc_auc=0.7450 (treino 0.7761)
+[14:08:12]   fold  7: roc_auc=0.7527 (treino 0.7765)
+[14:08:12]   fold  8: roc_auc=0.7417 (treino 0.7860)
+[14:08:12]   fold  9: roc_auc=0.7149 (treino 0.7860)
+[14:08:12]   fold 10: roc_auc=0.7356 (treino 0.7743)
+[14:08:12] VALIDAÇÃO roc_auc=0.7351±0.0128 f1=0.5779 threshold=0.26
